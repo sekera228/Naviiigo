@@ -135,7 +135,7 @@ def main_page():
                             return
                         ui.notify('Неверный логин или пароль', type='negative')
                     ui.button('Войти', on_click=do_login).classes('w-full mt-4')
-                    ui.label('admin/admin123, staff/staff123, client/client123').classes('text-xs text-gray-500 mt-2 text-center')
+                    ui.label('Демо: admin, staff, client. Пароли выводятся при инициализации базы.').classes('text-xs text-gray-500 mt-2 text-center')
                 
                 with ui.dialog() as dialog_reg, ui.card().classes('nav-card w-96'):
                     ui.label('Регистрация клиента').classes('text-xl font-bold text-pink-600 mb-4')

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "data": {
+    "clients": [
+      {
+        "id": 1,
+        "surname": "Клиент",
+        "name": "Клиент",
+        "patronymic": "Клиентович",
+        "address": "г. Москва",
+        "phone": "+7(999)000-00-00",
+        "login": "client"
+      }
+    ],
+    "employees": [
+      {
+        "id": 1,
+        "fio": "Администратор",
+        "login": "admin",
+        "role": "admin"
+      },
+      {
+        "id": 2,
+        "fio": "Сотрудник",
+        "login": "staff",
+        "role": "staff"
+      }
+    ],
+    "countries": [
+      {
+        "id": 1,
+        "name": "Турция"
+      },
+      {
+        "id": 2,
+        "name": "Египет"
+      }
+    ],
+    "hotels": [
+      {
+        "id": 1,
+        "country_id": 1,
+        "name": "Отель 5 звезд",
+        "stars": 5,
+        "address": "Белек",
+        "climate": "Средиземноморский"
+      },
+      {
+        "id": 2,
+        "country_id": 1,
+        "name": "Отель 4 звезды",
+        "stars": 4,
+        "address": "Кемер",
+        "climate": "Средиземноморский"
+      },
+      {
+        "id": 3,
+        "country_id": 2,
+        "name": "Отель 5 звезд",
+        "stars": 5,
+        "address": "Хургада",
+        "climate": "Пустынный"
+      },
+      {
+        "id": 4,
+        "country_id": 2,
+        "name": "Отель 3 звезды",
+        "stars": 3,
+        "address": "Шарм-эль-Шейх",
+        "climate": "Пустынный"
+      }
+    ],
+    "tours": [
+      {
+        "id": 1,
+        "hotel_id": 1,
+        "base_price": 50000
+      },
+      {
+        "id": 2,
+        "hotel_id": 2,
+        "base_price": 35000
+      },
+      {
+        "id": 3,
+        "hotel_id": 3,
+        "base_price": 45000
+      },
+      {
+        "id": 4,
+        "hotel_id": 4,
+        "base_price": 25000
+      }
+    ],
+    "discounts": [
+      {
+        "id": 1,
+        "name": "Скидка 1",
+        "amount": 5000,
+        "is_stackable": true
+      },
+      {
+        "id": 2,
+        "name": "Скидка 2",
+        "amount": 10000,
+        "is_stackable": false
+      }
+    ],
+    "sales": [],
+    "sale_items": []
+  },
+  "seed_template": true
+}
