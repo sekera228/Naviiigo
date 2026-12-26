@@ -39,6 +39,6 @@ test_p08_summary_includes_rows_beyond_display_limit (tests.test_operations.Opera
 test_p09_rounded_price_persists_in_database_and_csv (tests.test_operations.OperationsTests.test_p09_rounded_price_persists_in_database_and_csv) ... ok
 
 ----------------------------------------------------------------------
-Ran 38 tests in 0.454s
+Ran 38 tests in 0.486s
 
 OK
