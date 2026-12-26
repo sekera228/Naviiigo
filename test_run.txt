@@ -1,0 +1,44 @@
+Naviiigo | Python 3.12.16 | unittest
+test_v01_canonical_calendar_date (tests.test_validation.ValidationTests.test_v01_canonical_calendar_date) ... ok
+test_v02_tour_duration_and_rounding (tests.test_validation.ValidationTests.test_v02_tour_duration_and_rounding) ... ok
+test_v03_money_validation (tests.test_validation.ValidationTests.test_v03_money_validation) ... ok
+test_v04_broken_json_structure_and_version (tests.test_validation.ValidationTests.test_v04_broken_json_structure_and_version) ... ok
+test_v05_orphaned_reference_is_rejected (tests.test_validation.ValidationTests.test_v05_orphaned_reference_is_rejected) ... ok
+test_v06_invalid_reference_data_is_rejected (tests.test_validation.ValidationTests.test_v06_invalid_reference_data_is_rejected) ... ok
+test_f01_json_file_round_trip (tests.test_transfer.TransferTests.test_f01_json_file_round_trip) ... ok
+test_f02_json_restores_change (tests.test_transfer.TransferTests.test_f02_json_restores_change) ... ok
+test_f03_country_csv_preserves_encoding_and_quoting (tests.test_transfer.TransferTests.test_f03_country_csv_preserves_encoding_and_quoting) ... ok
+test_f04_country_csv_merges_and_normalizes (tests.test_transfer.TransferTests.test_f04_country_csv_merges_and_normalizes) ... ok
+test_f05_bad_country_csv_changes_nothing (tests.test_transfer.TransferTests.test_f05_bad_country_csv_changes_nothing) ... ok
+test_f06_sales_csv_includes_boundary_and_excludes_cancelled (tests.test_transfer.TransferTests.test_f06_sales_csv_includes_boundary_and_excludes_cancelled) ... ok
+test_f07_empty_period_and_reversed_period (tests.test_transfer.TransferTests.test_f07_empty_period_and_reversed_period) ... ok
+test_d01_script_creates_sqlite_and_keeps_initialized_data (tests.test_database.SalesDatabaseTests.test_d01_script_creates_sqlite_and_keeps_initialized_data) ... ok
+test_d02_linked_records_cannot_be_deleted (tests.test_database.SalesDatabaseTests.test_d02_linked_records_cannot_be_deleted) ... ok
+test_d03_client_crud_and_unique_login (tests.test_database.SalesDatabaseTests.test_d03_client_crud_and_unique_login) ... ok
+test_d04_two_positions_persist_with_summed_and_largest_fixed_discount (tests.test_database.SalesDatabaseTests.test_d04_two_positions_persist_with_summed_and_largest_fixed_discount) ... ok
+test_d05_discount_is_limited_by_subtotal (tests.test_database.SalesDatabaseTests.test_d05_discount_is_limited_by_subtotal) ... ok
+test_d06_invalid_sale_inputs_leave_no_records (tests.test_database.SalesDatabaseTests.test_d06_invalid_sale_inputs_leave_no_records) ... ok
+test_d07_sqlite_rolls_back_after_second_position_failure (tests.test_database.SalesDatabaseTests.test_d07_sqlite_rolls_back_after_second_position_failure) ... ok
+test_d08_only_owner_can_cancel_and_status_changes_once (tests.test_database.SalesDatabaseTests.test_d08_only_owner_can_cancel_and_status_changes_once) ... ok
+test_a01_aggregate_without_filters (tests.test_analytics.AnalyticsTests.test_a01_aggregate_without_filters) ... ok
+test_a02_and_filters_on_one_position (tests.test_analytics.AnalyticsTests.test_a02_and_filters_on_one_position) ... ok
+test_a03_or_filters_keep_one_row_per_deal (tests.test_analytics.AnalyticsTests.test_a03_or_filters_keep_one_row_per_deal) ... ok
+test_a04_casefold_and_grouped_deal_total (tests.test_analytics.AnalyticsTests.test_a04_casefold_and_grouped_deal_total) ... ok
+test_a05_inclusive_dates_amount_and_status (tests.test_analytics.AnalyticsTests.test_a05_inclusive_dates_amount_and_status) ... ok
+test_a06_no_matches_gives_numeric_zeroes (tests.test_analytics.AnalyticsTests.test_a06_no_matches_gives_numeric_zeroes) ... ok
+test_a07_text_query_populates_four_constraints (tests.test_analytics.AnalyticsTests.test_a07_text_query_populates_four_constraints) ... ok
+test_a08_invalid_rule_does_not_run_query (tests.test_analytics.AnalyticsTests.test_a08_invalid_rule_does_not_run_query) ... ok
+test_p01_creation_script_loads_selected_seed (tests.test_operations.OperationsTests.test_p01_creation_script_loads_selected_seed) ... ok
+test_p02_created_sale_is_found_by_client_and_employee (tests.test_operations.OperationsTests.test_p02_created_sale_is_found_by_client_and_employee) ... ok
+test_p03_cancellation_updates_export_and_analytics (tests.test_operations.OperationsTests.test_p03_cancellation_updates_export_and_analytics) ... ok
+test_p04_country_merge_preserves_search_relationship (tests.test_operations.OperationsTests.test_p04_country_merge_preserves_search_relationship) ... ok
+test_p05_json_restores_cancelled_sale_and_active_export (tests.test_operations.OperationsTests.test_p05_json_restores_cancelled_sale_and_active_export) ... ok
+test_p06_invalid_seed_does_not_create_database_file (tests.test_operations.OperationsTests.test_p06_invalid_seed_does_not_create_database_file) ... ok
+test_p07_database_rolls_back_whole_invalid_restore (tests.test_operations.OperationsTests.test_p07_database_rolls_back_whole_invalid_restore) ... ok
+test_p08_summary_includes_rows_beyond_display_limit (tests.test_operations.OperationsTests.test_p08_summary_includes_rows_beyond_display_limit) ... ok
+test_p09_rounded_price_persists_in_database_and_csv (tests.test_operations.OperationsTests.test_p09_rounded_price_persists_in_database_and_csv) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 0.454s
+
+OK
